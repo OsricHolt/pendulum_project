@@ -8,5 +8,6 @@ Phase 2(Completed):
 
 Phase 3:
 - Estimate the pendulum motion using a Kalman Filter
+    - Some parameters defined
 
 
